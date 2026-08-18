@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Roboto+Mono&display=swap');
+
+
+:root{
+
+    --branco:#ffffff;
+    --fundo:#000f9b;
+    --senha:#031B38;
+    --caixa:#06264D;
+    --borda:#000f9b;
+
+    --roboto:'Roboto', sans-serif;
+    --mono:'Roboto Mono', monospace;
+
+}
+
+
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+
+body{
+
+    background-color:var(--fundo);
+    color:var(--branco);
+    font-family:var(--roboto);
+
+}
+
+
+
+.conteudo{
+
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+
+}
+
+
+
+.conteudo-titulo{
+
+    text-align:center;
+    margin-top:60px;
+
+}
+
+
+
+.conteudo-titulo img{
+
+    width:50px;
+    margin-bottom:20px;
+
+}
+
+
+
+.titulo-principal{
+
+    font-family:var(--mono);
+    font-size:32px;
+
+}
+
+
+
+.titulo-secundario{
+
+    font-size:20px;
+    margin-top:15px;
+
+}
+
+
+
+
+.conteudo-senha{
+
+    margin-top:70px;
+
+    background:#00284f;
+
+    padding:25px;
+
+    border-bottom:5px solid #008cff;
+
+}
+
+
+
+.conteudo-senha label{
+
+    font-size:18px;
+
+}
+
+
+
+#campo-senha{
+
+    background:transparent;
+
+    border:none;
+
+    color:white;
+
+    font-family:var(--mono);
+
+    font-size:35px;
+
+    width:80%;
+
+}
+
+
+
+#campo-senha:focus{
+
+    outline:none;
+
+}
+
+
+
+
+.parametro{
+
+    background:#001d3d;
+
+    border:2px solid #0077ff;
+
+    margin-top:30px;
+
+    padding:25px;
+
+}
+
+
+
+.parametro-titulo{
+
+    font-family:var(--mono);
+
+    font-size:28px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+.parametro-coluna__senha{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:40px;
+
+}
+
+
+
+.parametro-senha{
+
+    width:100%;
+
+}
+
+
+
+.parametro-senha__titulo{
+
+    font-size:22px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.parametro-senha-botoes{
+
+    display:flex;
+
+    align-items:center;
+
+}
+
+
+
+.parametro-senha__botao{
+
+    width:60px;
+
+    height:60px;
+
+    background:#06264D;
+
+    border:2px solid #0077ff;
+
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+}
+
+
+
+.parametro-senha__texto{
+
+    width:70px;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-top:2px solid #0077ff;
+
+    border-bottom:2px solid #0077ff;
+
+    font-size:24px;
+
+}
+
+
+
+
+
+.parametro-senha-checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin:10px 0;
+
+}
+
+
+
+.checkbox{
+
+    width:18px;
+
+    height:18px;
+
+}
+
+
+
+
+label{
+
+    font-size:18px;
+
+}
+
+
+
+
+
+.barra{
+
+    height:30px;
+
+    width:100%;
+
+    background:#00284f;
+
+    margin:20px 0;
+
+}
+
+
+
+.forca{
+
+    height:30px;
+
+}
+
+
+
+.fraca{
+
+    width:30%;
+
+    background:#e71b32;
+
+}
+
+
+
+.media{
+
+    width:60%;
+
+    background:#faf408;
+
+}
+
+
+
+.forte{
+
+    width:100%;
+
+    background:#00ff85;
+
+}
+
+
+
+
+
+.parametro-senha-textos{
+
+    display:flex;
+
+    justify-content:space-between;
+
+}
+
+
+
+
+
+@media(min-width:768px){
+
+    .parametro-coluna__senha{
+
+        flex-direction:row;
+
+        flex-wrap:wrap;
+
+        justify-content:space-between;
+
+    }
+
+
+    .parametro-senha{
+
+        width:30%;
+
+    }
+
+
+    .parametro-senha:last-child{
+
+        width:30%;
+
+        margin-left:auto;
+
+    }
+
+}
